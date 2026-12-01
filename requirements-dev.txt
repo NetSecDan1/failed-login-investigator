@@ -1,11 +1,11 @@
 # Tooling for tests and the quality gates in .github/workflows/ci.yml
-pytest==9.1.1
+pytest==9.2.0
 pytest-cov==7.1.0
-pyyaml==6.0.3
+pyyaml==6.0.4
 jsonschema==4.26.0
-hypothesis==6.170.15
-ruff==0.17.5
+hypothesis==6.170.23
+ruff==0.17.6
 bandit==1.9.4
 pip-audit==2.10.1
-cfn-lint==1.60.1
+cfn-lint==1.61.0
 -r agent/requirements.txt
